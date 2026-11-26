@@ -1,0 +1,54 @@
+
+<html >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Tadka & Tales</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+                 
+<div class="login-container">
+
+    <div class="admin-logo">
+        <img src="logo.png" alt="Tadka & Tales – Contemporary Indian Cuisine">
+        <p>Restaurant Administration</p>
+    </div>
+
+    <h2>Admin Login</h2>
+    <p class="subtitle">Login to manage your restaurant website</p>
+
+    <form id="loginForm">
+        <label>Username</label>
+        <input type="text" id="username" placeholder="Enter username" required>
+
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter password" required>
+
+        <button type="submit">Login</button>
+        <p id="error"></p>
+    </form>
+
+    <a href="index.html" class="back-link">← Back to Website</a>
+
+</div>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
+
+    if (username === "admin" && password === "tadka123") {
+        sessionStorage.setItem("adminLoggedIn", "true");
+        window.location.href = "admin-dashboard.html";
+    } else {
+        document.getElementById("error").textContent =
+            "Incorrect username or password!";
+    }
+});
+</script>
+
+</body>
+</html>

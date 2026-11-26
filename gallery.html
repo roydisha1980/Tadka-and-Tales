@@ -1,0 +1,87 @@
+
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Tadka & Tales</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <a href="admin-login.html" class="admin-small">Admin</a>
+    <a class="brand-logo-link" href="index.html" aria-label="Tadka & Tales home"><img class="brand-logo" src="logo.png" alt="Tadka & Tales – Contemporary Indian Cuisine"></a>
+    <h1 id="siteHeading" hidden>Tadka & Tales</h1>
+    <p style="color:white">Explore Our Gallery</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section class="page-banner">
+    <h2 style="color:maroon">Our Food Gallery</h2>
+</section>
+
+<section class="section">
+    <div id="gallery-container" class="food-grid"></div>
+</section>
+<img src="our passion.jpg" height="250px" width="450">
+<img src="our promises.jpg" height="250px" width="450">
+<img src="paneer tikka.jpg" width="250" height="250">
+<img src="Dahi Bhalla.jpg" width="250" height="250">
+<img src="shahipaneer.webp" width="250" height="250">
+<img src="chhole bhature.jpg" width="250" height="250">
+<img src="dal-makhani.webp" width="250" height="250">
+<img src="dosa.jpg" width="250" height="250">
+<img src="idli sambhar.jpg" width="250" height="250">
+<img src="jeera rice.jpg" width="250" height="250">
+<img src="lassi with aloo parantha.jpg" width="250" height="250">
+<img src="pav bhaaji.jpg" width="250" height="250">
+<img src="special thali.jpg" width="250" height="250">
+<img src="tandooriroti.webp" width="250" height="250">
+<img src="naan.jpg" width="250" height="250">
+<img src="rasmalai.jpg" width="250" height="250">
+<img src="rasgulla.jpg" width="250" height="250">
+
+<footer>
+    <p> Tadka & Tales | Team Annam</p>
+</footer>
+
+<script>
+    // Load common website heading
+    const siteData = JSON.parse(localStorage.getItem("siteData")) || {};
+
+    document.getElementById("siteHeading").textContent =
+        siteData.siteHeading || "Tadka & Tales";
+
+    // Display gallery images saved by Admin
+    function displayGallery() {
+        const galleryContainer =
+            document.getElementById("gallery-container");
+
+        const galleryData =
+            JSON.parse(localStorage.getItem("galleryData")) || [];
+
+        galleryContainer.innerHTML = "";
+
+        galleryData.forEach(item => {
+            const image = document.createElement("img");
+
+            image.src = item.image;
+            image.alt = item.description || "Food Gallery Image";
+
+            galleryContainer.appendChild(image);
+        });
+    }
+
+    displayGallery();
+</script>
+
+</body>
+</html>

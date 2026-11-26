@@ -1,0 +1,107 @@
+
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Tadka & Tales</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a class="brand-logo-link" href="index.html" aria-label="Tadka & Tales home"><img class="brand-logo" src="logo.png" alt="Tadka & Tales – Contemporary Indian Cuisine"></a>
+    <h1 id="siteHeading" hidden>Tadka & Tales</h1>
+    <p id="siteTagline">Our Story, Our Flavours</p>
+</header>
+
+<nav>
+    <a href="admin-login.html" class="admin-small">Admin</a>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section class="content">
+
+    <h2>About Our Restaurant</h2>
+
+    <p id="aboutStory">
+        Tadka & Tales is a contemporary Indian cuisine restaurant
+        that celebrates the richness of Indian food and culture.
+        Our concept combines traditional Indian flavours,
+        fresh ingredients and modern presentation.
+    </p>
+
+    <h2>Our Mission</h2>
+
+    <p id="aboutMission">
+        Our mission is to provide delicious food. We believe that
+        great food begins with great quality. We are committed to
+        serving fresh, hygienically prepared and delicious meals
+        made with carefully selected ingredients. Customer
+        satisfaction, trust and quality are at the heart of
+        everything we do. From the first bite to the last, we
+        ensure that every dish is prepared with love, care and
+        authentic flavours. Your trust is our biggest achievement,
+        and your happiness is our priority! ❤️
+    </p>
+
+    <h2 id="visionHeading" hidden>Our Vision</h2>
+
+    <p id="aboutVision" hidden></p>
+
+    <p>
+        <img src="our passion.jpg"
+             width="200" height="200" alt="Our Passion">
+        <pre>
+<b>Our Passion</b>
+Every dish is made with love
+        </pre>
+    </p>
+
+    <p>
+        <img src="our promises.jpg"
+             width="200" height="200" alt="Our Promises">
+        <pre>
+<b>Our Promises</b>
+Making every meal memorable
+        </pre>
+    </p>
+
+</section>
+<footer>
+    <p>Team Annam | Tadka & Tales</p>
+</footer>
+
+<script>
+    // Load common website heading and tagline
+    const siteData = JSON.parse(localStorage.getItem("siteData")) || {};
+
+    document.getElementById("siteHeading").textContent =
+        siteData.siteHeading || "Tadka & Tales";
+
+    document.getElementById("siteTagline").textContent =
+        "Our Story, Our Flavours";
+
+    // Load About Page information
+    const aboutData = JSON.parse(localStorage.getItem("aboutData")) || {};
+
+    document.getElementById("aboutStory").textContent =
+        aboutData.story ||
+        "Tadka & Tales is a contemporary Indian cuisine restaurant that celebrates the richness of Indian food and culture. Our concept combines traditional Indian flavours, fresh ingredients and modern presentation.";
+
+    document.getElementById("aboutMission").textContent =
+        aboutData.mission ||
+        "Our mission is to provide delicious food. We believe that great food begins with great quality. We are committed to serving fresh, hygienically prepared and delicious meals made with carefully selected ingredients. Customer satisfaction, trust and quality are at the heart of everything we do. From the first bite to the last, we ensure that every dish is prepared with love, care and authentic flavours. Your trust is our biggest achievement, and your happiness is our priority! ❤️";
+
+    if (aboutData.vision && aboutData.vision.trim() !== "") {
+        document.getElementById("visionHeading").hidden = false;
+        document.getElementById("aboutVision").hidden = false;
+        document.getElementById("aboutVision").textContent = aboutData.vision;
+    }
+</script>
+
+</body>
+</html>

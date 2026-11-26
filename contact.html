@@ -1,0 +1,92 @@
+
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Tadka & Tales</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <a class="brand-logo-link" href="index.html" aria-label="Tadka & Tales home"><img class="brand-logo" src="logo.png" alt="Tadka & Tales – Contemporary Indian Cuisine"></a>
+    <h1 id="siteHeading" hidden>Tadka & Tales</h1>
+    <p style="color:white">We Would Love to Hear From You!</p>
+</header>
+
+<nav>
+    <a href="admin-login.html" class="admin-small">Admin</a>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section class="content">
+
+    <h2>Contact Us</h2>
+
+    <p><b>Address:</b> <span id="contactAddress">Gwalior, Madhya Pradesh, India</span></p>
+
+    <p><b>Phone:</b> <span id="contactPhone">+91 xxxxxxxxx1</span></p>
+
+    <p><b>Email:</b> <span id="contactEmail">tadkaandtales@gmail.com</span></p>
+
+    <p><b>Opening Hours:</b> <span id="contactHours"></span></p>
+
+    <h3>Send Us a Message</h3>
+
+    <form id="contactForm">
+
+        <label>Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label>Email:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <label>Subject:</label>
+        <input type="text" id="subject" placeholder="Enter subject">
+
+        <label>Message:</label>
+        <textarea id="message" placeholder="Write your message"></textarea>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <p id="response"></p>
+
+</section>
+<footer>
+    <p>Team Annam | Tadka & Tales</p>
+</footer>
+
+<script>
+    // Load common website heading
+    const siteData = JSON.parse(localStorage.getItem("siteData")) || {};
+
+    document.getElementById("siteHeading").textContent =
+        siteData.siteHeading || "Tadka & Tales";
+
+    // Load Contact Page information
+    const contactData =
+        JSON.parse(localStorage.getItem("contactData")) || {};
+
+    document.getElementById("contactAddress").textContent =
+        contactData.address || "Gwalior, Madhya Pradesh, India";
+
+    document.getElementById("contactPhone").textContent =
+        contactData.phone || "+91 xxxxxxxxx1";
+
+    document.getElementById("contactEmail").textContent =
+        contactData.email || "tadkaandtales@gmail.com";
+
+    document.getElementById("contactHours").textContent =
+        contactData.hours || "Please contact us for opening hours.";
+</script>
+
+</body>
+</html>
+

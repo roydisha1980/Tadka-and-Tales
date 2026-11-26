@@ -1,0 +1,225 @@
+
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Tadka & Tales</title>
+    <link rel="stylesheet" href="admin.css">
+    <script src="admin.js" defer></script>
+</head>
+<body>
+
+<header class="dashboard-header">
+    <div>
+        <img src="logo.png" alt="Tadka & Tales – Contemporary Indian Cuisine" style="width:220px;max-width:100%;height:auto;display:block;">
+        <p>Admin Dashboard</p>
+    </div>
+
+    <div>
+        <a href="index.html" target="_blank">View Website</a>
+        <button onclick="logout()">Logout</button>
+    </div>
+</header>
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <h3>Manage Website</h3>
+
+        <button onclick="showSection('home')">Home Page</button>
+        <button onclick="showSection('about')">About Page</button>
+        <button onclick="showSection('menu')">Menu Page</button>
+        <button onclick="showSection('orders')">Orders & Notifications</button>
+        <button onclick="showSection('feedback')">Customer Feedback</button>
+        <button onclick="showSection('gallery')">Gallery Page</button>
+        <button onclick="showSection('contact')">Contact Page</button>
+        <button onclick="showSection('appearance')">Appearance</button>
+    </aside>
+
+    <main class="dashboard-content">
+
+        <!-- HOME PAGE -->
+
+        <section id="home" class="admin-section">
+
+            <h2>Edit Home Page</h2>
+
+            <label>Website Heading</label>
+            <input type="text" id="siteHeading">
+
+            <label>Tagline</label>
+            <input type="text" id="tagline">
+
+            <label>Welcome Heading</label>
+            <input type="text" id="homeHeading">
+
+            <label>Welcome Description</label>
+            <textarea id="homeDescription"></textarea>
+
+            <label>Hero Image Path</label>
+            <input type="text" id="heroImage"
+                   placeholder="images/restaurant.jpg">
+
+            <label>Introduction Heading</label>
+            <input type="text" id="introHeading">
+
+            <label>Introduction Description</label>
+            <textarea id="introDescription"></textarea>
+
+            <label>Footer Text</label>
+            <input type="text" id="footer">
+
+            <button onclick="saveHome()">Save Home Page</button>
+
+        </section>
+
+
+        <!-- ABOUT PAGE -->
+
+        <section id="about" class="admin-section" hidden>
+
+            <h2>Edit About Page</h2>
+
+            <label>Our Story</label>
+            <textarea id="aboutStory"></textarea>
+
+            <label>Our Mission</label>
+            <textarea id="aboutMission"></textarea>
+
+            <label>Our Vision</label>
+            <textarea id="aboutVision"></textarea>
+
+            <button onclick="saveAbout()">Save About Page</button>
+
+        </section>
+
+
+        <!-- MENU PAGE -->
+
+        <section id="menu" class="admin-section" hidden>
+
+            <h2>Manage Menu</h2>
+
+            <h3>Edit Existing Food Prices</h3>
+            <p>Update the half and full prices of existing dishes.</p>
+
+            <div id="existingPricesList"></div>
+
+            <button onclick="savePrices()">Save Price Changes</button>
+
+            <hr>
+
+            <h3>Add New Dish</h3>
+
+            <label>Dish Name</label>
+            <input type="text" id="dishName">
+
+            <label>Description</label>
+            <textarea id="dishDescription"></textarea>
+
+            <label>Half Price</label>
+            <input type="number" id="halfPrice" min="0">
+
+            <label>Full Price</label>
+            <input type="number" id="fullPrice" min="0">
+
+            <label>Image Path</label>
+            <input type="text" id="dishImage"
+                   placeholder="images/paneer tikka.jpg">
+
+            <button onclick="addDish()">Add New Dish</button>
+
+            <div id="adminMenuList"></div>
+
+        </section>
+
+
+        <!-- ORDERS AND NOTIFICATIONS -->
+        <section id="orders" class="admin-section" hidden>
+            <h2>Orders & Notifications</h2>
+            <p>New customer orders appear here. Mark an order as delivered to ask the customer to confirm receipt.</p>
+            <div id="orderNotifications"></div>
+            <hr>
+            <h2>Most Ordered Food This Month</h2>
+            <p id="monthlyChartSubtitle"></p>
+            <div id="monthlyFoodChart" class="monthly-food-chart"></div>
+        </section>
+
+        <!-- CUSTOMER FEEDBACK -->
+        <section id="feedback" class="admin-section" hidden>
+            <h2>Customer Feedback</h2>
+            <p>Messages submitted through the Contact Us form appear here.</p>
+            <div id="customerFeedbackList">Loading feedback…</div>
+        </section>
+
+        <!-- GALLERY PAGE -->
+
+        <section id="gallery" class="admin-section" hidden>
+
+            <h2>Manage Gallery</h2>
+
+            <label>Image Path</label>
+            <input type="text" id="galleryImage">
+
+            <label>Image Description</label>
+            <input type="text" id="galleryDescription">
+
+            <button onclick="addGalleryImage()">Add Image</button>
+
+            <div id="adminGalleryList"></div>
+
+        </section>
+
+
+        <!-- CONTACT PAGE -->
+
+        <section id="contact" class="admin-section" hidden>
+
+            <h2>Edit Contact Page</h2>
+
+            <label>Address</label>
+            <textarea id="address"></textarea>
+
+            <label>Phone</label>
+            <input type="text" id="phone">
+
+            <label>Email</label>
+            <input type="email" id="email">
+
+            <label>Opening Hours</label>
+            <textarea id="hours"></textarea>
+
+            <button onclick="saveContact()">Save Contact Page</button>
+
+        </section>
+
+
+        <!-- APPEARANCE -->
+
+        <section id="appearance" class="admin-section" hidden>
+
+            <h2>Customize Website Appearance</h2>
+
+            <label>Header Color</label>
+            <input type="color" id="headerColor">
+
+            <label>Background Color</label>
+            <input type="color" id="backgroundColor">
+
+            <label>Accent Color</label>
+            <input type="color" id="accentColor">
+
+            <button onclick="saveAppearance()">Save Appearance</button>
+
+        </section>
+
+
+        <p id="successMessage"></p>
+
+    </main>
+
+</div>
+
+</body>
+</html>
+

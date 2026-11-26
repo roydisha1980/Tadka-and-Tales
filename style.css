@@ -1,0 +1,890 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #1B100A;
+    line-height: 1.6;
+    color: #FFF3DC;
+}
+
+/* Header */
+header {
+    background-color: #241008;
+    color: #FFF3DC;
+    text-align: center;
+    padding: 25px;
+    position: relative;
+}
+
+header h1 {
+    font-size: 38px;
+}
+
+/* Small Admin Button */
+.admin-small {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 11px;
+    color: #FFF3DC;
+    text-decoration: none;
+    background-color: transparent;
+    border: 1px solid #B98232;
+    padding: 4px 9px;
+    border-radius: 12px;
+}
+
+.admin-small:hover {
+    background-color: #B98232;
+    color: #241008;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #4A2512;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 12px;
+    gap: 5px;
+}
+
+nav a {
+    color: #FFF3DC;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #241008;
+    border-radius: 5px;
+}
+
+/* Navigation Buttons */
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+    margin-left: 0;
+}
+
+.nav-buttons button {
+    margin: 0;
+    padding: 10px 15px;
+}
+
+/* Home Page */
+.hero {
+    background: linear-gradient(#0007, #0007),
+    url("our passion.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #FFF3DC;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+}
+
+.hero p {
+    margin: 15px;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #D99A27;
+    color: #FFF3DC;
+    padding: 12px 25px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #6B3518;
+}
+
+/* Introduction and Content */
+.intro, .content {
+    padding: 35px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 1100px;
+}
+
+h2 {
+    color: #241008;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #4A2512;
+    margin: 20px 0 10px;
+}
+
+/* Menu */
+.menu-item {
+    background-color: #FFF3DC;
+    border: 1px solid #B98232;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+
+.menu-item p:last-child {
+    color: #4A2512;
+    font-weight: bold;
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.gallery img {
+    width: 45%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #4A2512;
+}
+
+/* Contact Form */
+form {
+    background-color: #FFF3DC;
+    padding: 25px;
+    border: 1px solid #B98232;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #B98232;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    background-color: #241008;
+    color: #FFF3DC;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4A2512;
+}
+
+/* Footer */
+footer {
+    background-color: #241008;
+    color: #FFF3DC;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Menu Table */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 25px;
+}
+
+.food-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFF3DC;
+    min-width: 1000px;
+}
+
+.food-table th {
+    background-color: #241008;
+    color: #FFF3DC;
+    padding: 15px;
+}
+
+.food-table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #B98232;
+}
+
+.food-table tr:nth-child(even) {
+    background-color: #1B100A;
+}
+
+.food-table tr:hover {
+    background-color: #3A2417;
+}
+
+.food-table img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.food-table select,
+.food-table input {
+    width: 75px;
+    padding: 8px;
+}
+
+/* Order Section */
+#cart-section,
+#bill-section {
+    background-color: #FFF3DC;
+    border: 2px solid #B98232;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 30px auto;
+}
+
+#bill-section,
+#admin-panel {
+    display: none;
+}
+
+.order-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-bottom: 1px solid #B98232;
+}
+
+.remove-btn {
+    background-color: #241008;
+    padding: 5px 10px;
+}
+
+#cart-total,
+#bill-total {
+    color: #241008;
+    margin-top: 20px;
+}
+
+/* Quantity Control */
+.quantity-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.quantity-control button {
+    background-color: #241008;
+    color: #FFF3DC;
+    border: none;
+    padding: 7px 12px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.quantity-control button:hover {
+    background-color: #4A2512;
+}
+
+.item-count {
+    font-size: 17px;
+    font-weight: bold;
+    min-width: 15px;
+}
+
+/* Login Popup */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #FFF3DC;
+    width: 90%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Admin Dashboard */
+.admin-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border-bottom: 1px solid #B98232;
+}
+
+.admin-row input {
+    width: 90px;
+    padding: 7px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-buttons {
+        margin: 10px auto;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .content, .intro {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .gallery img {
+        width: 100%;
+    }
+
+    .order-row,
+    .admin-row {
+        flex-wrap: wrap;
+    }
+
+    #cart-section,
+    #bill-section {
+        padding: 15px;
+    }
+}
+
+
+/* Tadka & Tales warm, dark-gold brand theme */
+.brand-logo-link {
+    display: inline-block;
+    line-height: 0;
+}
+.brand-logo {
+    display: block;
+    width: 320px;
+    max-width: 80vw;
+    height: auto;
+}
+header h1[hidden] { display: none; }
+input, textarea, select {
+    background-color: #2A1A12;
+    color: #FFF3DC;
+    border-color: #B98232;
+}
+input::placeholder, textarea::placeholder { color: #C9B69A; }
+
+
+/* Readability refinements: clear heading contrast across dark and light sections */
+body { color: #FFF3DC; }
+body h1, body h2, body h3, body h4 { color: #F5BD4A; }
+.hero h2, .page-banner h2, .content > h2, .intro h2 { color: #FFF3DC; }
+.content h3, .intro h3, .section h3 { color: #F5BD4A; }
+
+/* Light cards and forms use dark text for comfortable contrast */
+.menu-item, form, #cart-section, #bill-section, .modal-content {
+    color: #241008;
+}
+.menu-item h2, .menu-item h3, form h2, form h3,
+#cart-section h2, #cart-section h3, #bill-section h2, #bill-section h3,
+.modal-content h2, .modal-content h3 {
+    color: #6B3518;
+}
+form label, .menu-item p, #cart-section p, #bill-section p,
+.modal-content label { color: #3A1B0B; }
+
+/* Tables: dark lettering on cream rows, ivory lettering on dark alternate rows */
+.food-table { color: #241008; }
+.food-table th { color: #FFF3DC; }
+.food-table td { color: #241008; }
+.food-table tr:nth-child(even) td { color: #FFF3DC; }
+.food-table tr:hover td { color: #FFF3DC; }
+
+/* Keep links and secondary text visible against the dark theme */
+a { text-underline-offset: 3px; }
+
+/* =====================================================
+   WHITE + ROYAL GOLD THEME
+   Keeps the existing layouts, content and functionality.
+   ===================================================== */
+:root {
+    --brand-gold: #B77912;
+    --brand-gold-light: #E5AD3F;
+    --brand-ink: #352316;
+    --brand-muted: #6D5948;
+    --brand-cream: #FFFDF8;
+    --brand-border: #E8D7B7;
+}
+
+body {
+    background-color: #FFFFFF;
+    color: var(--brand-ink);
+}
+
+/* Preserve the original dark-brown header above the navigation */
+header {
+    background-color: #241008;
+    color: #FFF3DC;
+    border-bottom: none;
+}
+header #siteTagline {
+    color: #FFFFFF;
+}
+.brand-logo {
+    width: 320px;
+    max-width: 80vw;
+}
+/* Preserve the original brown navigation bar; only the page below it is white and gold */
+nav {
+    background-color: #4A2512;
+    border-bottom: none;
+    box-shadow: none;
+}
+nav a {
+    color: #FFF3DC;
+}
+nav a:hover,
+nav a:focus-visible {
+    background-color: #241008;
+    color: #F5BD4A;
+    border-radius: 5px;
+}
+.admin-small {
+    color: #FFF3DC;
+    border-color: var(--brand-gold);
+}
+.admin-small:hover {
+    background-color: var(--brand-gold);
+    color: #241008;
+}
+
+/* Clear heading and body-text contrast on white */
+body h1, body h2, body h3, body h4,
+.content h2, .intro h2, .section h2 {
+    color: #8A570B;
+}
+body p, .content p, .intro p, .section p,
+pre, label {
+    color: var(--brand-ink);
+}
+.hero {
+    color: #FFFFFF;
+}
+.hero h2, .page-banner h2 {
+    color: #FFFFFF;
+}
+.hero p, .page-banner p {
+    color: #FFFFFF;
+}
+
+/* Warm white cards, forms and tables */
+.menu-item, form, #cart-section, #bill-section, .modal-content {
+    background-color: var(--brand-cream);
+    color: var(--brand-ink);
+    border-color: var(--brand-border);
+}
+.menu-item h2, .menu-item h3, form h2, form h3,
+#cart-section h2, #cart-section h3, #bill-section h2, #bill-section h3,
+.modal-content h2, .modal-content h3 {
+    color: #8A570B;
+}
+input, textarea, select,
+.food-table select, .food-table input {
+    background-color: #FFFFFF;
+    color: var(--brand-ink);
+    border-color: #D9C39D;
+}
+input::placeholder, textarea::placeholder {
+    color: #887968;
+}
+.food-table {
+    background-color: #FFFFFF;
+    color: var(--brand-ink);
+}
+.food-table th {
+    background-color: #F4E7CC;
+    color: #59380D;
+}
+.food-table td,
+.food-table tr:nth-child(even) td,
+.food-table tr:hover td {
+    color: var(--brand-ink);
+}
+.food-table tr:nth-child(even) {
+    background-color: #FFFAF1;
+}
+.food-table tr:hover {
+    background-color: #FFF1D7;
+}
+
+/* Gold actions and accents */
+.btn, button, .quantity-control button {
+    background-color: #C58A22;
+    color: #FFFFFF;
+}
+.btn:hover, button:hover, .quantity-control button:hover {
+    background-color: #98620E;
+    color: #FFFFFF;
+}
+.gallery img {
+    border-color: #E0B45D;
+}
+footer {
+    background-color: #FFF9ED;
+    color: #59401F;
+    border-top: 1px solid var(--brand-border);
+}
+a {
+    text-underline-offset: 3px;
+}
+
+/* =================================
+   MENU PAGE - NEW DESIGN
+   ================================= */
+
+body {
+    background-color: #FFF8EE;
+}
+
+/* Main menu container */
+.menu-page {
+    width: 89%;
+    max-width: 1700px;
+    margin: 40px auto;
+    padding: 70px;
+    background-color: #FFFDFA;
+    border: 1px solid #E8D7B7;
+    border-radius: 25px;
+    color: #352316;
+}
+
+/* Menu heading */
+.menu-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.menu-heading span {
+    display: block;
+    color: #B77912;
+    letter-spacing: 6px;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.menu-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    color: #71321C;
+    margin-bottom: 20px;
+}
+
+.menu-heading p {
+    font-size: 23px;
+    color: #59380D;
+}
+
+/* Text above the table */
+.menu-description {
+    font-size: 22px;
+    margin-bottom: 25px;
+    color: #59380D;
+}
+
+/* Table */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 25px;
+    border-radius: 18px 18px 0 0;
+}
+
+.food-table {
+    width: 100%;
+    min-width: 1000px;
+    border-collapse: collapse;
+    background-color: #F9ECD8;
+    color: #352316;
+}
+
+/* Dark brown table heading */
+.food-table th {
+    background-color: #35190F;
+    color: #FFC653;
+    padding: 25px 15px;
+    font-size: 22px;
+    text-align: center;
+    border: none;
+}
+
+/* Food rows */
+.food-table td {
+    background-color: #F9ECD8;
+    color: #59380D;
+    padding: 20px 15px;
+    text-align: center;
+    font-size: 19px;
+    border: none;
+    border-bottom: 1px solid #E8D7B7;
+}
+
+/* Food images */
+.food-table img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Food names */
+.food-table td:first-child {
+    font-weight: bold;
+    min-width: 180px;
+}
+
+/* Descriptions */
+.food-table td:nth-child(2) {
+    min-width: 300px;
+}
+
+/* Size selection */
+.food-table select {
+    width: 125px;
+    padding: 10px;
+    background-color: white;
+    color: #352316;
+    border: 1px solid #D9C39D;
+    border-radius: 12px;
+    font-size: 17px;
+}
+
+/* Quantity buttons */
+.quantity-control {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.quantity-control button {
+    background-color: #71321C;
+    color: white;
+    font-size: 20px;
+    padding: 8px 14px;
+    border-radius: 12px;
+    margin: 0;
+}
+
+.quantity-control button:hover {
+    background-color: #A34D26;
+}
+
+.item-count {
+    color: #352316;
+    font-size: 20px;
+}
+
+/* Hover effect */
+.food-table tr:hover td {
+    background-color: #F5E2C5;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .menu-page {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .menu-heading h2 {
+        font-size: 38px;
+    }
+
+    .menu-heading p {
+        font-size: 17px;
+    }
+
+    .menu-description {
+        font-size: 17px;
+    }
+}
+
+/* MENU FONT SIZE FIX */
+
+.menu-heading span {
+    font-size: 13px;
+    letter-spacing: 5px;
+}
+
+.menu-heading h2 {
+    font-size: 42px;
+}
+
+.menu-heading p {
+    font-size: 18px;
+}
+
+.menu-description {
+    font-size: 18px;
+}
+
+.food-table th {
+    font-size: 17px;
+    padding: 20px 12px;
+}
+
+.food-table td {
+    font-size: 16px;
+    padding: 15px 12px;
+}
+
+.food-table img {
+    width: 120px;
+    height: 120px;
+}
+
+.food-table select {
+    font-size: 15px;
+}
+
+.quantity-control button {
+    font-size: 16px;
+    padding: 7px 11px;
+}
+
+.item-count {
+    font-size: 16px;
+}
+
+/* FINAL SMALL SIZE REFINEMENT */
+
+/* Slightly smaller outer box */
+.menu-page {
+    width: 92%;
+    max-width: 1700px;
+    padding: 50px 55px;
+    margin: 35px auto;
+}
+
+/* Slightly increase heading sizes */
+.menu-heading span {
+    font-size: 12px;
+}
+
+.menu-heading h2 {
+    font-size: 34px;
+}
+
+.menu-heading p {
+    font-size: 16px;
+}
+
+/* Slightly increase table text */
+.menu-description {
+    font-size: 16px;
+}
+
+.food-table th {
+    font-size: 15px;
+}
+
+.food-table td {
+    font-size: 14px;
+}
+
+.food-table td:first-child {
+    font-size: 15px;
+}
+
+.food-table td:nth-child(2) {
+    font-size: 14px;
+}
+
+/* Prices */
+.food-table td:nth-child(3),
+.food-table td:nth-child(4) {
+    font-size: 15px;
+}
+
+/* Dropdown */
+.food-table select {
+    font-size: 14px;
+}
+
+/* Quantity */
+.quantity-control button {
+    font-size: 15px;
+}
+
+.item-count {
+    font-size: 15px;
+}
+
+/* Elegant restaurant typography */
+header h1, h1, h2, h3, .section-title { font-family: 'Playfair Display', Georgia, serif; letter-spacing: .2px; }
+button, input, select, textarea { font-family: 'Lato', sans-serif; }
+button { transition: transform .16s ease, box-shadow .16s ease, filter .16s ease; }
+button:active { transform: translateY(1px) scale(.98); }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #d6a64b; outline-offset: 2px; }

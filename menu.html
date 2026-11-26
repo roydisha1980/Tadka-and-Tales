@@ -1,0 +1,492 @@
+
+<html>
+<head>
+    <title>Our Menu | Tadka & Tales</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <a href="admin-login.html" class="admin-small">Admin</a>
+
+    <a class="brand-logo-link" href="index.html" aria-label="Tadka & Tales home"><img class="brand-logo" src="logo.png" alt="Tadka & Tales – Contemporary Indian Cuisine"></a>
+    <h1 hidden>Tadka & Tales</h1>
+    <p style="color:white">Explore Our Delicious Menu</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+
+    <div class="nav-buttons">
+    <button onclick="goToCart()">My Order</button>
+</div>
+</nav>
+
+<section class="content menu-page">
+
+<div class="menu-heading">
+    <span>A TASTE OF INDIA</span>
+    <h2>Our Menu</h2>
+    <p>Choose your favourites and enjoy authentic desi flavours.</p>
+</div>
+
+<p class="menu-description">
+    Choose your favourite dishes and enjoy authentic desi flavours!
+</p>
+
+<div class="table-container">
+
+<table class="food-table">
+
+<tr>
+    <th>Food Item</th>
+    <th>Description</th>
+    <th>Half Price</th>
+    <th>Full Price</th>
+    <th>Select Size</th>
+    <th>Quantity</th>
+</tr>
+
+<!-- STARTERS -->
+
+<tr data-id="paneer-tikka" data-name="Paneer Tikka">
+<td>
+<img src="paneer tikka.jpg" width="100" height="100">
+<br>Paneer Tikka
+</td>
+<td>Grilled paneer with Indian spices.</td>
+<td class="half-price">₹120</td>
+<td class="full-price">₹220</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+<tr data-id="dahi-bhalla" data-name="Dahi Bhalla">
+<td>
+<img src="Dahi Bhalla.jpg" width="100" height="100">
+<br>Dahi Bhalla
+</td>
+<td>Soft, fluffy Bhalla dipped in sweet dahi and a tangy imli chutney.</td>
+<td class="half-price">₹70</td>
+<td class="full-price">₹120</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+<!-- MAIN COURSE -->
+
+<tr data-id="shahi-paneer" data-name="Shahi Paneer">
+<td>
+<img src="shahipaneer.webp" width="100" height="100">
+<br>Shahi Paneer
+</td>
+<td>Soft paneer cubes dipped in rich, creamy gravy with royal Indian spices.</td>
+<td class="half-price">₹160</td>
+<td class="full-price">₹280</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+<tr data-id="chhole-bhature" data-name="Chhole Bhature">
+<td>
+<img src="chhole bhature.jpg" width="100" height="100">
+<br>Chhole Bhature
+</td>
+<td>Spicy, masaledaar chhole served with hot, fluffy bhature. Full-on Punjabi swaad!</td>
+<td class="half-price">₹140</td>
+<td class="full-price">₹250</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+<tr data-id="dal-makhani" data-name="Dal Makhani">
+<td>
+<img src="dal-makhani.webp" width="100" height="100">
+<br>Dal Makhani
+</td>
+<td>Slow-cooked black dal with butter and cream. Ekdum rich aur creamy!</td>
+<td class="half-price">₹140</td>
+<td class="full-price">₹240</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+<tr data-id="dosa" data-name="Dosa">
+<td>
+<img src="dosa.jpg" width="100" height="100">
+<br>Dosa
+</td>
+<td>Crispy, golden dosa served hot with coconut chutney and tangy sambhar.</td>
+<td class="half-price">₹140</td>
+<td class="full-price">₹250</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+<tr data-id="idli-sambhar" data-name="Idli Sambhar">
+<td>
+<img src="idli sambhar.jpg" width="100" height="100">
+<br>Idli Sambhar
+</td>
+<td>Soft, fluffy idlis served with garma-garam sambhar and chutney.</td>
+<td class="half-price">₹110</td>
+<td class="full-price">₹200</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+<tr data-id="jeera-rice" data-name="Jeera Rice">
+<td>
+<img src="jeera rice.jpg" width="100" height="100">
+<br>Jeera Rice
+</td>
+<td>Fluffy basmati rice tossed with aromatic jeera and desi ghee.</td>
+<td class="half-price">₹90</td>
+<td class="full-price">₹160</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+<tr data-id="aloo-paratha" data-name="Aloo Paratha with Lassi">
+<td>
+<img src="lassi with aloo parantha.jpg" width="100" height="100">
+<br>Aloo Paratha with Lassi
+</td>
+<td>Ghee-laden parathas stuffed with spicy aloo, served with chilled lassi.</td>
+<td class="half-price">₹100</td>
+<td class="full-price">₹180</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+<tr data-id="pav-bhaji" data-name="Pav Bhaji">
+<td>
+<img src="pav bhaaji.jpg" width="100" height="100">
+<br>Pav Bhaji
+</td>
+<td>Spicy, buttery mashed vegetable bhaji served with toasted pav. Mumbai ka asli street-food swaad!</td>
+<td class="half-price">₹130</td>
+<td class="full-price">₹230</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+<tr data-id="special-thali" data-name="Special Thali">
+<td>
+<img src="special thali.jpg" width="100" height="100">
+<br>Special Thali
+</td>
+<td>Ek hi thaali mein poora swaad! A delicious mix of roti, rice, dal, sabzi and accompaniments.</td>
+<td class="half-price">₹170</td>
+<td class="full-price">₹280</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+<tr data-id="tandoori-roti" data-name="Tandoori Roti">
+<td>
+<img src="tandooriroti.webp" width="100" height="100">
+<br>Tandoori Roti
+</td>
+<td>Freshly baked whole-wheat roti with a smoky tandoori flavour.</td>
+<td class="half-price">₹10</td>
+<td class="full-price">₹15</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+<tr data-id="naan" data-name="Naan">
+<td>
+<img src="naan.jpg" width="100" height="100">
+<br>Naan
+</td>
+<td>Soft, buttery Indian bread, freshly baked in a traditional tandoor.</td>
+<td class="half-price">₹25</td>
+<td class="full-price">₹40</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+<!-- DESSERTS -->
+
+<tr data-id="rasmalai" data-name="Rasmalai">
+<td>
+<img src="rasmalai.jpg" width="100" height="100">
+<br>Rasmalai
+</td>
+<td>Soft, melt-in-the-mouth malai discs dipped in creamy, kesar-flavoured milk.</td>
+<td class="half-price">₹120</td>
+<td class="full-price">₹220</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+<tr data-id="rasgulla" data-name="Royal Rasgulla">
+<td>
+<img src="rasgulla.jpg" width="100" height="100">
+<br>Royal Rasgulla
+</td>
+<td>Soft, spongy chenna balls soaked in sweet, refreshing sugar syrup.</td>
+<td class="half-price">₹100</td>
+<td class="full-price">₹200</td>
+<td>
+<select class="size">
+<option value="half">Half</option>
+<option value="full">Full</option>
+</select>
+</td>
+<td>
+<div class="quantity-control">
+<button class="minus-btn">−</button>
+<span class="item-count">0</span>
+<button class="plus-btn">+</button>
+</div>
+</td>
+</tr>
+
+</table>
+</div>
+
+<p id="cart-message"></p>
+
+<!-- MY ORDER -->
+
+<section id="checkout-details" class="content" hidden>
+<h2>Delivery Details</h2>
+<p>Please provide your details so we can deliver your order.</p>
+<form id="checkoutForm">
+<label for="orderCustomer">Full Name *</label><input id="orderCustomer" type="text" autocomplete="name" required maxlength="80" placeholder="Your full name">
+<label for="orderAddress">Delivery Address *</label><textarea id="orderAddress" autocomplete="street-address" required maxlength="500" placeholder="House/flat, street, area, city, PIN code"></textarea>
+<label for="orderPhone">Contact Number *</label><input id="orderPhone" type="tel" autocomplete="tel" required pattern="[0-9+()\-\s]{7,20}" maxlength="20" placeholder="Mobile number">
+<label for="orderEmail">Email (optional)</label><input id="orderEmail" type="email" autocomplete="email" placeholder="you@example.com">
+<p id="checkout-message" role="status"></p>
+<button type="submit" id="placeOrderButton">Place Order</button>
+<button type="button" onclick="cancelCheckout()">Cancel</button>
+</form></section>
+<section id="cart-section">
+
+<h2>My Order</h2>
+
+<div id="cart-items"></div>
+
+<h3 id="cart-total">Total: ₹0</h3>
+
+<button onclick="checkout()">Checkout</button>
+<button onclick="clearCart()">Clear Order</button>
+
+</section>
+
+</section>
+
+<!-- CUSTOMER ORDER STATUS -->
+<section id="customer-orders" class="content">
+    <h2>My Orders & Notifications</h2>
+    <p>Track your submitted orders here. Once the admin marks an order as delivered, confirm that you have received it.</p>
+    <div id="customer-order-list"></div>
+</section>
+
+<!-- ADMIN LOGIN -->
+
+<div id="login-modal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeLogin()">&times;</span>
+
+<h2>Admin Login</h2>
+
+<label>Username:</label>
+<input type="text" id="admin-user">
+
+<label>Password:</label>
+<input type="password" id="admin-pass">
+
+<button onclick="adminLogin()">Login</button>
+
+<p id="login-message"></p>
+
+</div>
+</div>
+
+<!-- ADMIN DASHBOARD -->
+
+<section id="admin-panel" class="content">
+
+<h2>Admin Dashboard</h2>
+
+<p>Manage and update food prices here.</p>
+
+<div id="admin-prices"></div>
+
+<button onclick="savePrices()">Save Changes</button>
+<button onclick="adminLogout()">Logout</button>
+
+<p id="admin-message"></p>
+
+</section>
+
+<footer>
+<p>Team Annam | Tadka & Tales</p>
+</footer>
+
+</body>
+</html>

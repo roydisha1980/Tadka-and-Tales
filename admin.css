@@ -1,0 +1,324 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #1B100A;
+    color: #FFF3DC;
+}
+
+.login-container {
+    width: 380px;
+    max-width: 90%;
+    background-color: #FFF3DC;
+    margin: 100px auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000025;
+}
+
+.admin-logo {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #241008;
+}
+
+.admin-logo h1 {
+    font-size: 28px;
+}
+
+.admin-logo p {
+    color: #D99A27;
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #C9B69A;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #B98232;
+    border-radius: 5px;
+    font-family: 'Lato', sans-serif;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button {
+    background-color: brown;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #B98232;
+}
+
+.login-container button {
+    width: 100%;
+}
+
+#error {
+    color: #F0A08A;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #241008;
+    text-decoration: none;
+}
+
+.dashboard-header {
+    background-color: maroon;
+    color: #FFF3DC;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.dashboard-header a {
+    color: #FFF3DC;
+    margin-right: 15px;
+}
+
+.dashboard-layout {
+    display: flex;
+    min-height: 85vh;
+}
+
+.sidebar {
+    width: 230px;
+    background-color: #32190E;
+    padding: 25px 15px;
+    color: #FFF3DC;
+}
+
+.sidebar h3 {
+    margin-bottom: 20px;
+}
+
+.sidebar button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background-color: #4A2512;
+    margin: 10px 0;
+}
+
+.sidebar button:hover {
+    background-color: #D99A27;
+}
+
+.dashboard-content {
+    flex: 1;
+    padding: 35px;
+}
+
+.admin-section {
+    background-color: #FFF3DC;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000055;
+    max-width: 900px;
+}
+
+.admin-section h2 {
+    color: #241008;
+    margin-bottom: 15px;
+}
+
+.admin-section button {
+    background-color: #D99A27;
+}
+
+.admin-section button:hover {
+    background-color: #B98232;
+}
+
+#successMessage {
+    color: green;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.admin-item {
+    border: 1px solid #6B4A2D;
+    padding: 12px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+@media(max-width: 700px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .dashboard-header {
+        gap: 15px;
+    }
+
+    .dashboard-content {
+        padding: 15px;
+    }
+}
+
+
+/* Shared Tadka & Tales branding */
+body { background-color: #1B100A; color: #FFF3DC; }
+.login-container, .admin-section { background-color: #2A1A12; color: #FFF3DC; border: 1px solid #6B4A2D; }
+.admin-logo { color: #D99A27; }
+.admin-logo img { display: block; width: 260px; max-width: 100%; height: auto; margin: 0 auto 12px; }
+.admin-logo p, .subtitle { color: #E5C58D; }
+.dashboard-header { background-color: #160B06; }
+.dashboard-header h1 { color: #F5BD4A; }
+.dashboard-content h2, .admin-section h2 { color: #F5BD4A; }
+input, textarea, select { background-color: #1B100A; color: #FFF3DC; border-color: #B98232; }
+input::placeholder, textarea::placeholder { color: #C9B69A; }
+
+
+
+.login-container h2, .admin-section h2, .admin-section h3 { color: #F5BD4A; }
+.admin-section p, .admin-section label, .admin-item { color: #FFF3DC; }
+.login-container label { color: #3A1B0B; }
+.login-container .subtitle { color: #6B4A2D; }
+.sidebar h3 { color: #F5BD4A; }
+.dashboard-header h1 { color: #F5BD4A; }
+
+/* White + royal gold admin theme */
+body {
+    background-color: #FFFFFF;
+    color: #352316;
+}
+.login-container, .admin-section {
+    background-color: #FFFDF8;
+    color: #352316;
+    border: 1px solid #E8D7B7;
+}
+.admin-logo, .admin-logo h1,
+.login-container h2, .admin-section h2,
+.admin-section h3, .dashboard-content h2 {
+    color: #8A570B;
+}
+.admin-logo p, .subtitle {
+    color: #6D5948;
+}
+
+.dashboard-header h1 {
+    color: #8A570B;
+}
+.dashboard-header a, .back-link {
+    color: #8A570B;
+}
+.dashboard-layout {
+    background-color: #FFFFFF;
+}
+.sidebar {
+    background-color: #FFF8EA;
+    color: #352316;
+    border-right: 1px solid #E8D7B7;
+}
+.sidebar h3 {
+    color: #8A570B;
+}
+.sidebar button, button, .admin-section button {
+    background-color: #C58A22;
+    color: #FFFFFF;
+}
+.sidebar button:hover, button:hover, .admin-section button:hover {
+    background-color: #98620E;
+}
+input, textarea, select {
+    background-color: #FFFFFF;
+    color: #352316;
+    border-color: #D9C39D;
+}
+input::placeholder, textarea::placeholder, .login-container .subtitle {
+    color: #6D5948;
+}
+.admin-section p, .admin-section label, .admin-item,
+.login-container label {
+    color: #352316;
+}
+.admin-item {
+    border-color: #E8D7B7;
+}
+
+
+/* Orders, notifications and monthly popularity chart */
+.order-notification {
+    align-items: center;
+    margin: 14px 0;
+    padding: 16px;
+    background: #FFFAF0;
+    border-radius: 8px;
+}
+.order-notification > div { line-height: 1.8; }
+.monthly-food-chart { margin-top: 18px; }
+.chart-row {
+    display: grid;
+    grid-template-columns: minmax(110px, 180px) 1fr 35px;
+    align-items: center;
+    gap: 12px;
+    margin: 13px 0;
+}
+.chart-label { font-weight: 600; color: #352316; }
+.chart-track {
+    height: 17px;
+    background: #F0E5D2;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.chart-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #C58A22, #E6B84F);
+    border-radius: 20px;
+}
+.customer-order-card { align-items: center; }
+#customer-orders { margin-top: 25px; }
+@media(max-width: 600px) {
+    .chart-row { grid-template-columns: 95px 1fr 25px; gap: 7px; }
+}
+
+.admin-container h1, .admin-container h2, .admin-section h2 { font-family: 'Playfair Display', Georgia, serif; }
+button { transition: transform .16s ease, box-shadow .16s ease, filter .16s ease; }
+button:active { transform: translateY(1px) scale(.98); }
